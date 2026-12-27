@@ -1,0 +1,23 @@
+# Local environment and secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Local datasets and experiment artifacts
+/data/raw/
+/data/processed/
+/mlruns/
+/mlartifacts/
+/mlflow.db
+
+# macOS
+.DS_Store
