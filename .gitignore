@@ -18,6 +18,7 @@ __pycache__/
 /mlruns/
 /mlartifacts/
 /mlflow.db
+/artifacts/
 
 # macOS
 .DS_Store
